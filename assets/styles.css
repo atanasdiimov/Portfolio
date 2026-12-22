@@ -1519,6 +1519,10 @@ html.js.app-ready .reveal.is-visible.tilt-photo {
   border-radius: 18px;
 }
 
+.gallery-photo-grid + .gallery-photo-grid {
+  margin-top: 1rem;
+}
+
 .gallery-photo-grid--mixed .gallery-photo-box {
   aspect-ratio: auto;
   align-self: center;
@@ -1531,6 +1535,15 @@ html.js.app-ready .reveal.is-visible.tilt-photo {
 @media (min-width: 760px) {
   .gallery-photo-grid.gallery-photo-grid--mixed {
     grid-template-columns: 1.2fr 1fr 1fr;
+  }
+
+  .gallery-photo-grid.gallery-photo-grid--four {
+    grid-template-columns: 1fr 1fr 0.8fr 1fr;
+  }
+
+  .gallery-photo-grid--four .gallery-photo-box--portrait:last-child {
+    grid-column: 4;
+    grid-row: 1 / span 2;
   }
 
   .gallery-photo-grid--mixed .gallery-photo-box--portrait {
